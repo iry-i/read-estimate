@@ -100,3 +100,4 @@ MIT © 2026
 ---
 
 **Contributions welcome!** See [PROPOSAL.md](PROPOSAL.md) for the original project plan.
+**Created as final assignment for Introduction to Open Source (2026)**
