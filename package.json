@@ -1,0 +1,35 @@
+{
+  "name": "read-estimate",
+  "version": "1.0.0",
+  "description": "Tiny zero-dependency utility to estimate reading time, speaking time, and word count from text. Perfect for blogs, docs, and content tools.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/index.test.js"
+  },
+  "keywords": [
+    "reading-time",
+    "read-time",
+    "word-count",
+    "speaking-time",
+    "estimate",
+    "blog",
+    "content",
+    "utility"
+  ],
+  "author": "Nazira Babadjanova",
+  "license": "MIT",
+  "files": [
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iry-i/read-estimate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iry-i/read-estimate/issues"
+  },
+  "homepage": "https://github.com/iry-i/read-estimate#readme"
+}
